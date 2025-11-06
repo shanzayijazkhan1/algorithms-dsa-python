@@ -1,7 +1,5 @@
 # Algorithms & Data Structures (Python)
 
-Interview-ready implementations with tests and a simple CLI runner.
-
 ## Includes
 - Arrays, linked lists, stacks, queues, graphs
 - Sorting (merge/quick/heap), binary search
